@@ -1,0 +1,38 @@
+ @font-face {
+    font-family: "roboto";
+    src: url(font/static/Roboto-Medium.ttf);
+ }
+
+ body {
+    font-family: "roboto";
+    margin: 0;
+ }
+
+ ul {
+    list-style: none;
+ }
+
+ a {
+    text-decoration: none;
+ }
+
+ header {
+    background-color: #BEB8EB;
+    text-align: center;
+ }
+
+ .header_title {
+    margin: 0;
+ }
+
+ .nav_container {
+    display: flex;
+    gap: 10px;
+ }
+
+ .nav_header {
+    display: flex;
+    gap: 50px;
+    justify-content: flex-end;
+    padding-right: 30px;
+ }
